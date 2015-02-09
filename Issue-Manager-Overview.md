@@ -1,5 +1,6 @@
 ##Types of Issues
-  * Task       : Task label is something that need to get done.
+  * Task       
+    * Task label is something that need to get done.
   * Code       : Code label that means the task involves coding.
   * Graphics   : Graphics label means the task involves graphics in some way.
   * Blocked    : Blocked label means the task is blocked until some other task is done.
