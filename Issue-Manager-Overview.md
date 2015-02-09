@@ -1,7 +1,7 @@
 ##Types of Issues
    Task       
     * Task label is something that need to get done.
-   Code       
+   Code     
     * Code label that means the task involves coding.
    Graphics   
     * Graphics label means the task involves graphics in some way.
