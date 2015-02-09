@@ -1,15 +1,15 @@
 ##Types of Issues
-  * Task       
+   Task       
     * Task label is something that need to get done.
-  * Code       
+   Code       
     * Code label that means the task involves coding.
-  * Graphics   
+   Graphics   
     * Graphics label means the task involves graphics in some way.
-  * Blocked    
+   Blocked    
     * Blocked label means the task is blocked until some other task is done.
-  * Discussion 
+   Discussion 
     * Discussion label is a general discussion thread.
-  * Learning   
+   Learning   
     * Leaning label states to learn something about a topic to complete a task.
-  * Resources
+   Resources
     * Resources is a general resource for use.
