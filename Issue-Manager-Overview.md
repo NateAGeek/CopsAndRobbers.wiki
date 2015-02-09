@@ -13,3 +13,5 @@
     * Leaning label states to learn something about a topic to complete a task.
   * Resources
     * Resources is a general resource for use.
+  * Help
+    * Help label is used to signify help is required.
